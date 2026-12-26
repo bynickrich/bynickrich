@@ -1,37 +1,20 @@
-# Nick Richardson
+# Hey, I'm Nick
 
-**Design Engineer focused on frontend systems and product quality.**
+**I design interfaces and ship them in code.**
 
-I have designed software for 10 years. I now design product experiences and build production interfaces.
+I've spent ten years designing software, and these days I build it too. Right now I'm a design engineer at the [Project Management Institute](https://www.pmi.org/).
 
-I work at the **[Project Management Institute](https://www.pmi.org/)**. I work with product designers and frontend engineers from early product decisions through implementation.
+[![DataPoint before and after the redesign. Before: a full-screen map covered in identical blue dots. After: a map with distinct markers for each station type, filters along the top and a list of results beside it.](./datapoint-before-after.gif)](https://bynickrich.com/work/datapoint)
 
-[Portfolio](https://bynickrich.com) · [LinkedIn](https://www.linkedin.com/in/bynickrich/) · [Contact](https://bynickrich.com/contact)
+That's **DataPoint**, a traffic-data app for city planners. I was the only designer, and I'd never worked in traffic planning, so I spent the first month learning it. [Here's how it got from one to the other.](https://bynickrich.com/work/datapoint)
 
-## Results
+A couple of other things I've worked on:
 
-- I led the next version of **Catalyst**, PMI's enterprise design system. It supports Figma, React, Tailwind CSS, and Radix UI. More than **90% of PMI frontend projects** use it.
-- I was the sole designer for **[DataPoint 2.0](https://bynickrich.com/work/datapoint)**. The team shipped the product, its capacity-planning tools, and the Cardinal design system. About **30 customers were waiting to onboard**.
-- I set the visual direction for the **Zentra** brand, web app, mobile apps, and design system.
+- **Catalyst**, PMI's design system. I led the latest generation, in Figma and in React with Tailwind and Radix. More than 90% of PMI's frontend projects use it.
+- **Zentra**, access control for apartment buildings, on web, iOS and Android. Property staff couldn't tell what the icons meant, so I replaced the important ones with words.
 
-## Frontend work
+Before PMI I was at Allegion and Quality Counts, with project work for Thermo Fisher, AWS, Wells Fargo and OKCoin in between.
 
-I work with React, Next.js, TypeScript, JavaScript, Svelte, SvelteKit, Tailwind CSS, HTML, and CSS.
+Off the clock it's Formula 1, World of Warcraft, Halo and mechanical keyboards. My Pomeranian, Sophie, likes to join meetings.
 
-My systems work includes component APIs, design tokens, variants, themes, documentation, accessibility, and responsive behavior.
-
-I built **[bynickrich.com](https://bynickrich.com)** with SvelteKit, Svelte 5, TypeScript, Tailwind CSS, and MDsveX. [View the source.](https://github.com/bynickrich/personal-site)
-
-## Experience
-
-- **Design Engineer, Project Management Institute** — 2024–present
-- **Product Designer, Design Systems, Project Management Institute** — 2023–2024
-- **Senior UI Designer, Allegion** — 2022–2023
-- **UI/UX Designer, Quality Counts** — 2021–2022
-- **Product Designer, Allegion** — 2016–2020
-
-## Next role
-
-I'm looking for a frontend-leaning Design Engineer role on a small, focused product team. I do my best work with people who care about customers, sweat the details, and want to make hard things feel simple.
-
-[See my work](https://bynickrich.com/work) · [Contact me](https://bynickrich.com/contact)
+**[bynickrich.com](https://bynickrich.com)** · [Say hi on LinkedIn](https://www.linkedin.com/in/bynickrich/)
